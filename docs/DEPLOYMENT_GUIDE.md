@@ -95,7 +95,7 @@ In your backend service **Variables** tab, add:
 | Variable | Value |
 |----------|-------|
 | `DATABASE_URL` | `postgresql://postgres:YOUR_PASSWORD@metro.proxy.rlwy.net:41671/railway` |
-| `OPENROUTER_API_KEY` | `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` |
+| `OPENROUTER_API_KEY` | `your_openrouter_api_key_here` |
 | `FRONTEND_URL` | `https://autoapply-ai-git-main-hasnainzxcs-projects.vercel.app` |
 
 #### D. Get Backend URL
